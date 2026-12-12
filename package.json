@@ -23,7 +23,7 @@
     "@types/node-cron": "^4.6.0",
     "@types/selenium-webdriver": "^4.35.7",
     "eslint": "^10.16.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "packageManager": "pnpm@12.29.0"
 }
