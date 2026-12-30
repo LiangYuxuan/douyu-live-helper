@@ -13,9 +13,9 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "node-cron": "^4.6.2",
+    "node-cron": "^4.7.0",
     "selenium-webdriver": "^4.55.0",
-    "tsx": "^4.23.16"
+    "tsx": "^4.23.18"
   },
   "devDependencies": {
     "@rhyster/eslint-config": "^2.1.5",
